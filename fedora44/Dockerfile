@@ -1,5 +1,5 @@
 # Use the official Fedoara 44 base image from Quay
-FROM quay.io/fedora/fedora:44@sha256:7f7b2df12baab964cb77e53fda086264f8c7ad815cc61998667c336731d03625
+FROM quay.io/fedora/fedora:44@sha256:e0424fff30d20f5f27be631a340380aec495eee8779858b6c636f588ba642329
 LABEL maintainer="iamenr0s"
 
 ENV PIP_ROOT_USER_ACTION=ignore
